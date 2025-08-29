@@ -1,11 +1,11 @@
 Dados do aluno
 
--Primeiro Nome:
--Profissão:
--Cidade:
--O que faz nas horas vaga:
--Feedback sobre o curso Qualidade de Software:
--Feedback sobre a plataforma de estudo da EBAC:
+-Primeiro Nome: Mayky
+-Profissão: Engenheiro de Software
+-Cidade: Manaus
+-O que faz nas horas vaga: Música ,Jogo video games e andar de moto
+-Feedback sobre o curso Qualidade de Software: É interessante, tem muitos assuntos.
+-Feedback sobre a plataforma de estudo da EBAC:Platadorma simplificada.
 
 Obrigado!!!
 
